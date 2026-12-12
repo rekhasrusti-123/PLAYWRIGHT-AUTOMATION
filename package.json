@@ -1,0 +1,12 @@
+{
+  "name": "e2e_playwright_automation",
+  "version": "1.0.0",
+  "description": "\"Playwright automation\"",
+  "license": "ISC",
+  "author": "\"Rekha A S\"",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
