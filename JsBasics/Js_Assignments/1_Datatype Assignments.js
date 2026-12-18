@@ -174,6 +174,8 @@ Answer:
 typeof userName return "null"
 
 
+
+
 4. Why is typeof null considered unusual in JavaScript?
 Answer: even though null is primitive the typeof null returns "object" due to legacy bug from 
 javascript's first implimentation, this featue is retailed for backward compatibilty, 
